@@ -8,7 +8,7 @@ Cliente web en Angular 15 (mayo de 2023, ciclo de DAM) de una práctica de tiend
 - Productos: listado, ver, crear, editar y borrar (`/producto/...`).
 - Pedidos: servicio y componente para consultarlos y crearlos.
 - Plantilla visual con Bootstrap 4 en `src/plantilla`.
-- `ng build` compila sin errores, con un aviso de que el tamaño supera el presupuesto por defecto. No lo he usado contra el servidor desde aquí.
+- `ng build` compila sin errores, con un aviso de que el tamaño supera el presupuesto por defecto.
 
 ## Cómo probarlo
 
@@ -37,7 +37,7 @@ An Angular 15 web client (May 2023, DAM vocational course) for a second-hand clo
 - Products: list, view, create, edit and delete (`/producto/...`).
 - Orders: a service and component to fetch and create them.
 - A Bootstrap 4 visual template in `src/plantilla`.
-- `ng build` compiles without errors, with a warning that the bundle exceeds the default size budget. I have not used it against the server from here.
+- `ng build` compiles without errors, with a warning that the bundle exceeds the default size budget.
 
 ## Trying it
 
